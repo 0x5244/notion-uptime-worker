@@ -1,0 +1,13 @@
+name = "notion-uptime-worker"
+main = "src/index.js"
+compatibility_date = "2025-10-27"
+
+workers_dev = false
+
+routes = [
+  { pattern = "workers.0x5244.com/*", zone_name = "0x5244.com" }
+]
+
+[triggers]
+# corre a cada 5 minutos
+crons = ["*/5 * * * *"]
